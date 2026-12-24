@@ -2,7 +2,7 @@
 
 How many times a year do companies report a new auditor, withdraw their financial statements or file late? This table counts the SEC filings for each year since 2021.
 
-**Full tables and method:** https://clearcapresearch.com/sec-filing-statistics
+**Full tables and method:** [SEC filing statistics by year](https://clearcapresearch.com/sec-filing-statistics)
 
 | Column | What it counts |
 |---|---|
@@ -35,6 +35,6 @@ The first number is the company's CIK, the second is the item. There is a [walkt
 
 ## Reuse
 
-You may reuse this table with a link to https://clearcapresearch.com/sec-filing-statistics.
+You may reuse this table with a link to [our statistics page](https://clearcapresearch.com/sec-filing-statistics).
 
 Source: SEC EDGAR, counted by [ClearCap Research](https://clearcapresearch.com). Facts, not advice.
