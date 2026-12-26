@@ -38,3 +38,12 @@ The first number is the company's CIK, the second is the item. There is a [walkt
 You may reuse this table with a link to [our statistics page](https://clearcapresearch.com/sec-filing-statistics).
 
 Source: SEC EDGAR, counted by [ClearCap Research](https://clearcapresearch.com). Facts, not advice.
+
+
+## More free records, same idea
+
+**Workplace safety:** [how to look up a company's OSHA record](https://clearcapresearch.com/guide-osha-records)
+
+**Environment:** [how to look up a company's EPA record](https://clearcapresearch.com/guide-epa-records), with a [Python walkthrough on DEV](https://dev.to/clearcapresearch/look-up-a-companys-epa-inspections-with-python-and-the-free-echo-api-3e9b)
+
+**Recalls:** [FDA recalls by company since 2021](https://clearcapresearch.com/fda-recalls-by-company)
