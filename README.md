@@ -33,11 +33,19 @@ python count_items.py 1234567 5.02
 
 The first number is the company's CIK, the second is the item. There is a [walkthrough on DEV](https://dev.to/clearcapresearch/count-any-8-k-event-for-any-company-with-30-lines-of-python-and-free-sec-data-27gi).
 
+## Also here: OSHA inspections by year
+
+`osha-inspections-by-year.csv` counts the workplace inspections opened each year since 2021, how many have a citation on file, how many have a serious, repeat or willful one, and the severe injury reports sent to federal OSHA. An inspection can be in more than one citation column. **2026 runs to December 16**, and citations for it are still being issued.
+
+**Full tables and method:** [OSHA inspection statistics by year](https://clearcapresearch.com/osha-inspection-statistics)
+
+There is a [walkthrough on DEV](https://dev.to/clearcapresearch/check-a-company-name-against-the-us-sanctions-lists-with-python-431o) for checking a company name against the US sanctions lists, and a [table of 25 companies checked](https://clearcapresearch.com/sanctions-list-check-by-company).
+
 ## Reuse
 
-You may reuse this table with a link to [our statistics page](https://clearcapresearch.com/sec-filing-statistics).
+You may reuse these tables with a link to the page each one comes from.
 
-Source: SEC EDGAR, counted by [ClearCap Research](https://clearcapresearch.com). Facts, not advice.
+Sources: SEC EDGAR and US Department of Labor (OSHA), counted by [ClearCap Research](https://clearcapresearch.com). Facts, not advice.
 
 
 ## More free records, same idea
